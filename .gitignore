@@ -1,0 +1,14 @@
+# Runtime / local data
+mobile-pwa/data.json
+
+# Android / Gradle build outputs
+android-studio-project/.gradle/
+android-studio-project/build/
+android-studio-project/app/build/
+android-studio-project/local.properties
+android-studio-project/.idea/
+*.iml
+
+# OS / Editor
+.DS_Store
+Thumbs.db

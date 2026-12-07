@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_admin_users" android:icon="@drawable/ic_person" android:title="Users" />
+    <item android:id="@+id/nav_admin_courses" android:icon="@drawable/ic_courses" android:title="Courses" />
+    <item android:id="@+id/nav_admin_notices" android:icon="@drawable/ic_notices" android:title="Notices" />
+    <item android:id="@+id/nav_admin_stats" android:icon="@drawable/ic_stats" android:title="Stats" />
+</menu>
